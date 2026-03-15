@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#07081C"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Back Button -->
+
+        <TextView
+            android:id="@+id/backDashboard"
+            android:text="← Back to Dashboard"
+            android:textColor="#9AA0B3"
+            android:textSize="14sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Title -->
+
+        <TextView
+            android:text="Create Agreement"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Draft a new legal agreement"
+            android:textColor="#9AA0B3"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+
+        <!-- Recipient Card -->
+
+        <LinearLayout
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Recipient Email"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:id="@+id/recipientEmail"
+                android:hint="recipient@example.com"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#777"
+                android:background="@drawable/input_bg"
+                android:padding="12dp"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="The recipient will receive this agreement for review"
+                android:textColor="#9AA0B3"
+                android:textSize="12sp"
+                android:layout_marginTop="6dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+
+        <!-- Agreement Details Card -->
+
+        <LinearLayout
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Agreement Details"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:id="@+id/agreementContent"
+                android:hint="Enter the terms and conditions of your agreement..."
+                android:textColor="#FFFFFF"
+                android:textColorHint="#777"
+                android:background="@drawable/input_bg"
+                android:padding="12dp"
+                android:gravity="top"
+                android:minHeight="120dp"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Include all relevant terms, conditions, and legal details"
+                android:textColor="#9AA0B3"
+                android:textSize="12sp"
+                android:layout_marginTop="6dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+
+        <!-- Security Card -->
+
+        <LinearLayout
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Cryptographic Security"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Your agreement will be secured with SHA-256 hashing, creating an immutable cryptographic proof of the document."
+                android:textColor="#9AA0B3"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+
+        <!-- Send Button -->
+
+        <Button
+            android:id="@+id/sendAgreementBtn"
+            android:text="Send Agreement"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/gradient_button"
+            android:layout_marginTop="24dp"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"/>
+
+        <Button
+            android:id="@+id/uploadDocBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload Supporting Document"/>
+
+    </LinearLayout>
+
+</ScrollView>

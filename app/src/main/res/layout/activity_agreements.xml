@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="24dp"
+    android:paddingTop="48dp"
+    android:background="#07081C"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Back -->
+
+    <TextView
+        android:id="@+id/backDashboard"
+        android:text="← Back to Dashboard"
+        android:textColor="#9AA0B3"
+        android:textSize="14sp"
+        android:layout_marginBottom="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Title -->
+
+    <TextView
+        android:text="My Agreements"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginTop="4dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/agreementsCount"
+        android:text="0 agreements found"
+        android:textColor="#9AA0B3"
+        android:layout_marginBottom="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Search -->
+
+    <EditText
+        android:id="@+id/searchBar"
+        android:hint="Search agreements..."
+        android:textColor="#FFFFFF"
+        android:textColorHint="#777"
+        android:background="@drawable/input_bg"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"/>
+
+    <!-- Agreements List -->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/agreementsRecycler"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "891285319266",
+    "project_id": "consentra-146ef",
+    "storage_bucket": "consentra-146ef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891285319266:android:8c63cb2a6f196af139ab3b",
+        "android_client_info": {
+          "package_name": "com.ray.consentra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDC6Fjgn_l2W5oSsgXkEZfdGzxnt919hbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#07081C">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Logo + App Name -->
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginBottom="30dp"
+            android:gravity="center_vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:backgroundTint="#7B61FF"
+                android:src="@drawable/ic_launcher_foreground" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="Consentra"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Welcome Text -->
+
+        <TextView
+            android:text="Welcome back"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Sign in to access your agreements"
+            android:textColor="#9AA0B3"
+            android:textSize="14sp"
+            android:layout_marginBottom="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Email -->
+
+        <TextView
+            android:text="Email"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/email"
+            android:hint="your.email@example.com"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#888888"
+            android:background="@drawable/input_bg"
+            android:padding="14dp"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Password -->
+
+        <TextView
+            android:text="Password"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="18dp"
+            android:textSize="14sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/password"
+            android:hint="Enter your password"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#888888"
+            android:background="@drawable/input_bg"
+            android:inputType="textPassword"
+            android:padding="14dp"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Forgot Password -->
+
+        <TextView
+            android:text="Forgot password?"
+            android:textColor="#7B61FF"
+            android:layout_gravity="end"
+            android:layout_marginTop="6dp"
+            android:textSize="12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Continue Button -->
+
+        <Button
+            android:id="@+id/loginBtn"
+            android:text="Continue"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/gradient_button"
+            android:layout_marginTop="22dp"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"/>
+
+        <!-- OR Divider -->
+
+        <TextView
+            android:text="or"
+            android:textColor="#9AA0B3"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Biometric Button -->
+
+        <Button
+            android:text="Sign in with Biometric"
+            android:background="@drawable/input_bg"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"/>
+
+        <!-- Signup -->
+
+        <TextView
+            android:id="@+id/signupText"
+            android:text="Don't have an account? Sign up"
+            android:textColor="#9AA0B3"
+            android:textSize="14sp"
+            android:layout_marginTop="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+</ScrollView>

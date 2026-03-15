@@ -1,0 +1,21 @@
+<resources>
+
+    <!-- Global paddings -->
+    <dimen name="screen_padding">24dp</dimen>
+    <dimen name="section_spacing">30dp</dimen>
+
+    <!-- Card spacing -->
+    <dimen name="card_margin_top">16dp</dimen>
+    <dimen name="card_padding">18dp</dimen>
+    <dimen name="card_radius">18dp</dimen>
+
+    <!-- Text spacing -->
+    <dimen name="text_spacing_small">6dp</dimen>
+    <dimen name="text_spacing_medium">10dp</dimen>
+    <dimen name="text_spacing_large">16dp</dimen>
+
+    <!-- Button -->
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="button_radius">30dp</dimen>
+
+</resources>
